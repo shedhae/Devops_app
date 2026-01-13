@@ -1,0 +1,19 @@
+# Bandit Security Configuration
+# https://bandit.readthedocs.io/
+
+[bandit]
+# Exclude test files from security scanning
+exclude_dirs = ['/tests', '/venv', '/.venv']
+
+# Tests to skip (if needed)
+# skips = ['B101', 'B601']
+
+# Severity level (LOW, MEDIUM, HIGH)
+level = 'LOW'
+
+# Confidence level (LOW, MEDIUM, HIGH)
+confidence = 'MEDIUM'
+
+[bandit.assert_used]
+# Skip assert_used check in tests
+skips = ['*/test_*.py', '*/tests/*']

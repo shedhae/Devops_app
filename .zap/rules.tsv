@@ -1,0 +1,7 @@
+# OWASP ZAP Rules Configuration
+# Format: rule_id  IGNORE|WARN|FAIL  description
+
+# Ignore some rules for development
+10096	WARN	Timestamp Disclosure
+10109	WARN	Modern Web Application
+10021	IGNORE	X-Content-Type-Options Header Missing
